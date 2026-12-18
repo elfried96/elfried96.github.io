@@ -1,224 +1,349 @@
-<!DOCTYPE html>
-<html lang="fr-FR">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Présentation de KINZOUN Elfried - CV">
-    <title>Mon CV en ligne</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elfried Kinzoun</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Je construis des modèles de vision qui tiennent dans peu de mémoire et qui disent quand ils ne savent pas : détection d&#x27;inondations et d&#x27;incendies sur images Sentinel-2, surveillance vidéo, drones et robots.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='6' fill='%230E1A24'/%3E%3Cdefs%3E%3CclipPath id='ek-hauteur'%3E%3Crect x='0' y='14' width='48' height='20'/%3E%3C/clipPath%3E%3C/defs%3E
+  %3Cpath d='M4 12.5V4h8.5M35.5 4H44v8.5M44 35.5V44h-8.5M12.5 44H4v-8.5' fill='none' stroke='%23E8B04B' stroke-width='2.6'/%3E
+  %3Cg transform='translate(-1.2 0)'%3E
+    %3Cg fill='%23E4EAEE'%3E
+      %3Crect x='11.5' y='14' width='3.4' height='20'/%3E
+      %3Crect x='11.5' y='14' width='10' height='3.4'/%3E
+      %3Crect x='11.5' y='22.3' width='8.2' height='3.4'/%3E
+      %3Crect x='11.5' y='30.6' width='10' height='3.4'/%3E
+    %3C/g%3E
+    %3Cg clip-path='url(%23ek-hauteur)' stroke='%23E4EAEE' stroke-width='3.4'%3E
+      %3Cpath d='M28 27.4 39.6 12.6M31.6 22.6 40.4 35.6'/%3E
+    %3C/g%3E
+    %3Cpath d='M28 16.6v14.8' stroke='%23E8B04B' stroke-width='3.4'/%3E
+    %3Ccircle cx='28' cy='14' r='2.6' fill='%230E1A24' stroke='%23E8B04B' stroke-width='2.2'/%3E
+    %3Ccircle cx='28' cy='34' r='2.6' fill='%230E1A24' stroke='%23E8B04B' stroke-width='2.2'/%3E
+  %3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Salle de veille orbitale : chaque projet est un passage, chaque décision a son libellé. */
+:root {
+  --fond: #0E1A24; --surface: #142431; --trait: #2A3D4C; --trait-fort: #56707F;
+  --encre: #E4EAEE; --gris: #8FA3B0; --signal: #E8B04B;
+  --eau: #5BA8C9; --vegetation: #6FA86A; --feu: #E2734F; color-scheme: dark;
+  --titre: "Barlow Semi Condensed", "Arial Narrow", system-ui, sans-serif;
+  --texte: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --donnee: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --fond: #F2F4F1; --surface: #FFFFFF; --trait: #C9D1D6; --trait-fort: #7C8C96;
+  --encre: #0E1A24; --gris: #4E5F6B; --signal: #8A5A00;
+  --eau: #1F6487; --vegetation: #3A6B36; --feu: #A8401C; color-scheme: light } }
+:root[data-theme="light"] {
+  --fond: #F2F4F1; --surface: #FFFFFF; --trait: #C9D1D6; --trait-fort: #7C8C96;
+  --encre: #0E1A24; --gris: #4E5F6B; --signal: #8A5A00;
+  --eau: #1F6487; --vegetation: #3A6B36; --feu: #A8401C; color-scheme: light }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --fond: #0E1A24; --surface: #142431; --trait: #2A3D4C; --trait-fort: #56707F;
+  --encre: #E4EAEE; --gris: #8FA3B0; --signal: #E8B04B;
+  --eau: #5BA8C9; --vegetation: #6FA86A; --feu: #E2734F; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --fond: #0E1A24; --surface: #142431; --trait: #2A3D4C; --trait-fort: #56707F;
+  --encre: #E4EAEE; --gris: #8FA3B0; --signal: #E8B04B;
+  --eau: #5BA8C9; --vegetation: #6FA86A; --feu: #E2734F; color-scheme: dark }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 16px/1.6 var(--texte) }
+a { color: var(--signal); text-underline-offset: 3px }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px }
+h1, h2, h3 { font-family: var(--titre); font-weight: 600; text-wrap: balance; margin: 0; line-height: 1.05 }
+.etiquette { font: 500 12px/1.4 var(--donnee); letter-spacing: .08em; text-transform: uppercase; color: var(--gris) }
+.page { max-width: 1120px; margin: 0 auto; padding-block: 0 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 80px }
 
-    <!-- Balises Meta pour le Référencement (SEO) -->
-    <meta name="keywords" content="CV, KINZOUN Elfried, Intelligence Artificielle, Développeur, Web, Informatique">
-    <meta name="author" content="KINZOUN Elfried">
-    <meta name="robots" content="index, follow">
-    <meta name="revisit-after" content="7 days">
-    <meta name="language" content="French">
-    <meta name="og:title" content="Mon CV en ligne">
-    <meta name="og:description" content="Présentation de KINZOUN Elfried - CV">
-    <meta name="og:image" content="url_de_l_image">
-    <meta name="og:url" content="url_de_votre_site">
-    <meta name="og:site_name" content="Mon CV en ligne">
+/* Barre de télémétrie */
+.barre { position: sticky; top: 0; z-index: 5; background: var(--fond); border-bottom: 1px solid var(--trait);
+  display: flex; align-items: center; gap: 16px; padding: 10px 0; font: 12px var(--donnee); color: var(--gris) }
+.marque { display: flex; align-items: center; gap: 10px; color: var(--encre); text-decoration: none }
+.marque .logo { width: 32px; height: 32px; flex: none }
+.logo .reticule { stroke: var(--signal) } .logo .lettre { fill: var(--encre) } .logo .bras { stroke: var(--encre) }
+.logo .point { fill: var(--fond); stroke: var(--signal) }
+.marque span { font: 600 18px/1 var(--titre) }
+.barre .compte { padding-left: 16px; border-left: 1px solid var(--trait) }
+.barre nav { display: flex; gap: 16px; margin-left: auto; flex-wrap: wrap }
+.barre nav a { color: var(--gris); text-decoration: none }
+.barre nav a:hover { color: var(--encre) }
+.theme { font: 12px var(--donnee); background: none; color: var(--gris); border: 1px solid var(--trait-fort); border-radius: 2px; padding: 3px 8px; cursor: pointer; margin-left: auto }
+.barre nav + .theme { margin-left: 0 }
+.theme:hover { color: var(--encre); border-color: var(--signal) }
+.barre + .entete { margin-top: -48px }
+section, .projet { scroll-margin-top: 64px }
+.progres { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--signal); transform-origin: left; transform: scaleX(0) }
 
-    <!-- Balises Meta pour les réseaux sociaux -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@votre_compte_twitter">
-    <meta name="twitter:creator" content="@votre_compte_twitter">
-    <meta name="twitter:title" content="Mon CV en ligne">
-    <meta name="twitter:description" content="Présentation de KINZOUN Elfried - CV">
-    <meta name="twitter:image" content="url_de_l_image_twitter">
+/* En-tête */
+.entete { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 48px; align-items: start; padding-top: 32px }
+.identite { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 24px; align-items: start }
+.photo { width: 120px; aspect-ratio: 1; object-fit: cover; object-position: center 20%; border-radius: 2px; border: 1px solid var(--trait); max-width: 100% }
+.entete h1 { font-size: clamp(39px, 7vw, 64px); letter-spacing: -.01em }
+.entete .titre { font: 14px/1.5 var(--donnee); color: var(--gris); margin: 12px 0 20px }
+.accroche { max-width: 62ch; margin: 0 0 20px; font-size: 18px }
+.recherche { border: 1px solid var(--trait); background: var(--surface); padding: 12px 16px; max-width: 68ch; margin: 0 0 20px; border-radius: 2px }
+.recherche .etiquette { color: var(--signal) }
+.contacts .etiquette { white-space: nowrap }
+.contacts { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style: none; padding: 0; margin: 0; font: 14px var(--donnee) }
+.contacts li { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; min-width: 0; overflow-wrap: anywhere }
+.copier { font: 12px var(--donnee); border: 1px solid var(--trait-fort); background: none; color: var(--encre); border-radius: 2px; padding: 2px 8px; cursor: pointer }
+.copier:hover { border-color: var(--signal) }
 
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+/* Trace au sol : Cotonou et Paris sont sur le même méridien */
+.trace { border: 1px solid var(--trait); background: var(--surface); border-radius: 2px; padding: 14px 16px; font: 12px var(--donnee); color: var(--gris) }
+.trace svg { display: block; width: 100%; height: auto; margin: 8px 0 }
+.trace .grille { stroke: var(--trait); stroke-width: 1 }
+.trace .meridien { stroke: var(--signal); stroke-width: 2; stroke-dasharray: 340; stroke-dashoffset: 340; animation: tracer 2.4s .3s ease-out forwards }
+.trace .point { fill: var(--surface); stroke: var(--signal); stroke-width: 2 }
+.trace text { font: 11px var(--donnee); fill: var(--gris) }
+.trace text.lieu { fill: var(--encre); font-size: 12px }
+@keyframes tracer { to { stroke-dashoffset: 0 } }
 
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <h1>KINZOUN Elfried</h1>
-    </header>
+/* Sections et filtres */
+.section-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; border-bottom: 1px solid var(--trait-fort); padding-bottom: 12px }
+.section-tete h2 { font-size: 39px }
+.filtres { display: flex; flex-wrap: wrap; gap: 6px }
+.filtres button { font: 12px var(--donnee); padding: 5px 12px; border-radius: 2px; border: 1px solid var(--trait-fort); background: none; color: var(--encre); cursor: pointer }
+.filtres button:hover { border-color: var(--signal) }
+.filtres button[aria-pressed="true"] { background: var(--signal); color: var(--fond); border-color: var(--signal) }
 
-    <nav>
-        <div class="table">
-            <ul>
-                <li class="menu-ind">
-                    <a href="index.html">Accueil</a>
-                </li>
-                <li class="menu-exp">
-                    <a href="expérience_pro.html">Expériences professionnelles</a>
-                </li>
-                <li class="menu-hob">
-                    <a href="hobbies.html">Loisirs</a>
-                </li>
-                <li class="menu-cont">
-                    <a href="contact.html">Contactez-moi !</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
+/* Passages (projets) */
+.projet { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; padding-block: 48px; border-bottom: 1px solid var(--trait) }
+.meta { display: grid; gap: 16px; align-content: start; font-size: 14px; position: sticky; top: 72px; align-self: start }
+.passage { font: 500 12px var(--donnee); letter-spacing: .08em; color: var(--signal) }
+.meta dl { margin: 0; display: grid; gap: 12px }
+.meta dt { font: 500 11px var(--donnee); letter-spacing: .08em; text-transform: uppercase; color: var(--gris) }
+.meta dd { margin: 2px 0 0 }
+.statut { font: 500 12px var(--donnee); letter-spacing: .08em; text-transform: uppercase; padding: 3px 10px; border: 1px solid currentColor; border-radius: 2px; justify-self: start }
+.statut.fini { color: var(--vegetation) } .statut.actif { color: var(--eau) } .statut.pause { color: var(--signal) }
+.corps { display: grid; gap: 20px; min-width: 0 }
+.corps h3 { font-size: clamp(31px, 4vw, 49px) }
+.sous-titre { color: var(--gris); font-size: 20px; margin: -10px 0 0 }
+.corps p { margin: 0; max-width: 68ch }
+.chiffres { display: flex; flex-wrap: wrap; border-block: 1px solid var(--trait) }
+.chiffres div { padding: 12px 24px 12px 0; margin-right: 24px; border-right: 1px solid var(--trait) }
+.chiffres div:last-child { border-right: 0 }
+.chiffres strong { display: block; font: 500 25px var(--donnee); font-variant-numeric: tabular-nums; color: var(--encre) }
+.chiffres span { font-size: 13px; color: var(--gris) }
+.realisations { margin: 0; padding-left: 0; list-style: none; max-width: 68ch; display: grid; gap: 6px }
+.realisations li { padding-left: 20px; position: relative }
+.realisations li::before { content: "→"; position: absolute; left: 0; color: var(--gris); font-family: var(--donnee) }
+.stack { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0 }
+.stack li { font: 12px var(--donnee); padding: 2px 8px; border: 1px solid var(--trait); border-radius: 2px; color: var(--gris) }
+.liens { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 600 }
+.note { font-size: 14px; color: var(--gris) }
 
-    <article>
-        <section class="présentation">
-            <div class="sec">
-                <h1>Qui suis-je</h1>
-            </div>
-            <div class="left">
-                <img class="image" src="images/steve.png" alt="Ma photo">
-            </div>
-            <div class="right">
-                <p>Je m'appelle KINZOUN Elfried, j'ai 18 ans et je suis étudiant en deuxième année de licence à l'IFRI.</p>
-                <p>Je suis un ingénieur en IA en devenir.</p>
-            </div>
-        </section>
-        <section class="parcours">
-            <h1>Parcours et expériences</h1>
-            <div class="sec">
-                <h2>Expériences professionnelles</h2>
-                <div class="exp">
-                    <div class="left">
-                        <h3>2022-2023</h3>
-                    </div>
-                    <div class="right">
-                        <p>Création d'un programme en C pouvant gérer les notes des étudiants d'une salle de classe, faire leur rang et afficher leur bulletin.</p>
-                    </div>
-                </div>
-                <div class="exp">
-                    <div class="left">
-                        <h3>2022-2023</h3>
-                    </div>
-                    <div class="right">
-                        <p>Création d'un programme en Python pouvant gérer les notes des étudiants d'une salle de classe, faire leur rang et afficher leur bulletin.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="exp">
-                <div class="left">
-                    <h3>2022-2023</h3>
-                </div>
-                <div class="right">
-                    <h3>Responsable de groupe Projet intégrateur</h3>
-                    <p>Participation au projet de création d'une application web pouvant gérer l'emploi du temps des étudiants.</p>
-                </div>
-            </div>
-            <div class="exp">
-                <div class="left">
-                    <h3>2022-2023</h3>
-                </div>
-                <div class="right">
-                    <h3>Responsable de groupe projet Langage SQL</h3>
-                    <p>Participation au projet SQL dont le but est d'étudier le ministère du numérique et de la digitalisation et de convaincre la Ministre du numérique à adopter MySQL et à lui proposer une base de données pouvant rendre meilleur leur service.</p>
-                </div>
-                <h2>Parcours scolaires</h2>
-                <div class="exp">
-                    <div class="left">
-                        <h3>2015-2016</h3>
-                    </div>
-                    <div class="right">
-                        <h3>CEP</h3>
-                        <p>Obtention du certificat d'études primaires (CEP).</p>
-                    </div>
-                    <div class="exp">
-                        <div class="left">
-                            <h3>2019-2020</h3>
-                        </div>
-                        <div class="right">
-                            <h3>BEPC</h3>
-                            <p>Obtention du Brevet d'études du premier cycle (BEPC).</p>
-                        </div>
-                        <div class="exp">
-                            <div class="left">
-                                <h3>2021-2022</h3>
-                            </div>
-                            <div class="right">
-                                <h3>BAC</h3>
-                                <p>Obtention du Baccalauréat série D (BAC D).</p>
-                            </div>
-                        </div>
-                        <div class="exp">
-                            <div class="left">
-                                <h3>2022-2023</h3>
-                            </div>
-                            <div class="right">
-                                <h3>Licence 1</h3>
-                                <p>Première année de licence en informatique (Intelligence artificielle) à l'université d'Abomey-Calavi à l'Institut de Formation et de Recherche en Informatique (IFRI).</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="competences">
-            <h1>Compétences et niveau</h1>
-            <div class="sec">
-                <div class="cleft">
-                    <div class="sous">
-                        <div class="sousleft"><h3>Compétences</h3></div>
-                        <div class="sousright"><h3>Niveau</h3></div>
-                    </div>
-                    <div class="sous">
-                        <div class="sousleft"><p>SQL</p></div>
-                        <div class="sousright"><p>Avancé</p></div>
-                    </div>
-                    <div class="sous">
-                        <div class="sousleft"><p>Langage C</p></div>
-                        <div class="sousright"><p>Avancé</p></div>
-                    </div> <br>
-                    <div class="sous">
-                        <div class="sousleft">Langage C++</div>
-                        <div class="sousright"><p>Intermédiaire</p></div>
-                    </div><br>
-                    <div class="sous">
-                        <div class="sousleft"><p>Java</p></div>
-                        <div class="sousright"><p>Intermédiaire</p></div>
-                    </div><br>
-                </div>
-                <div class="cright">
-                    <div class="sous">
-                        <div class="sousleft"><h3><p>Compétences</p></h3></div>
-                        <div class="sousright"><h3><p>Niveau</p></h3></div>
-                    </div>
-                    <div class="sous">
-                        <div class="sousleft"><p>HTML/CSS</p></div>
-                        <div class="sousright"><p>Expert</p></div>
-                    </div>
-                    <div class="sous">
-                        <div class="sousleft"><p>Langage Python</p></div>
-                        <div class="sousright"><p>Intermédiaire</p></div>
-                    </div>
-                    <div class="sous">
-                        <div class="sousleft"><p>Pandas, NumPy, Scikit-learn</p></div>
-                        <div class="sousright"><p>Intermédiaire</p></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="recommendation">
-            <h1>Recommandations (à télécharger)</h1>
-           <div class="sec">
-            <div class="reco">
-                <h2>Openclassroom</h2>
-                <div class="left">
-                    <a href="images/pdf/certificat01.pdf" target="_blank"><img src="images/elfried.jpg" alt=""></a>
-                </div>
-                <div class="right">
-                    <p>Félicitations, Elfried a obtenu le certificat Openclassroom.</p>
-                </div>
-            </div>
-            <div class="reco">
-                <h2>Sololearn</h2>
-                <div class="left">
-                    <a href="images/pdf/certificat01.pdf" target="_blank"><img src="images/elfried.jpg" alt=""></a>
-                </div>
-                <div class="right">
-                    <p>Félicitations, Elfried a obtenu le certificat Sololearn.</p>
-                </div>
-            </div>
-           </div>
-        </section>
-    </article>
-    <footer>
-        <div class="stv">
-            <p>Copyright 2023 KINZOUN Elfried - Toute reproduction interdite</p>
-        </div>
-    </footer>
-</body>
+/* Couverture dans un réticule, puis bande de vignettes */
+.couverture { position: relative; margin: 0; padding: 10px }
+.couverture::before, .couverture::after { content: ""; position: absolute; width: 22px; height: 22px; border: 2px solid var(--signal); pointer-events: none }
+.couverture::before { top: 0; left: 0; border-right: 0; border-bottom: 0 }
+.couverture::after { bottom: 0; right: 0; border-left: 0; border-top: 0 }
+.couverture button { padding: 0; border: 1px solid var(--trait); background: var(--surface); cursor: zoom-in; display: block; width: 100%; border-radius: 2px; overflow: hidden }
+.couverture img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; max-width: 100% }
+.couverture figcaption, .galerie figcaption { font-size: 13px; color: var(--gris); margin-top: 6px }
+.balayage img { clip-path: inset(0 0 100% 0); transition: clip-path 1.1s cubic-bezier(.2, .7, .2, 1) }
+.balayage.vu img { clip-path: inset(0 0 0 0) }
+.galerie { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity }
+.galerie figure { margin: 0; flex: 0 0 min(240px, 70%); scroll-snap-align: start }
+.galerie button { padding: 0; border: 1px solid var(--trait); background: var(--surface); border-radius: 2px; cursor: zoom-in; display: block; width: 100% }
+.galerie button:hover { border-color: var(--signal) }
+.galerie img, .galerie video { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; max-width: 100% }
+
+/* Curseur de seuil (valeurs mesurées, pas d'interpolation) */
+.seuils { border: 1px solid var(--trait); background: var(--surface); border-radius: 2px; padding: 16px 20px; display: grid; gap: 14px }
+.seuils .ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px }
+.seuils input[type=range] { flex: 1 1 200px; accent-color: var(--signal) }
+.seuils output { font: 500 14px var(--donnee); color: var(--signal); min-width: 12ch }
+.seuils .mesures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px }
+.seuils .mesures strong { display: block; font: 500 25px var(--donnee); font-variant-numeric: tabular-nums }
+.seuils .mesures span { font-size: 13px; color: var(--gris) }
+.seuils .eau { color: var(--eau) } .seuils .feu { color: var(--feu) }
+.seuils .commentaire { font-size: 14px; margin: 0 }
+.seuils .source { font: 12px var(--donnee); color: var(--gris); margin: 0 }
+
+/* Parcours le long du méridien */
+.colonnes { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 48px }
+.parcours { list-style: none; margin: 24px 0 0 6px; padding: 0 0 0 20px; border-left: 2px solid var(--trait); display: grid; gap: 0 }
+.parcours li { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0 12px 8px }
+.parcours li::before { content: ""; position: absolute; left: -27px; top: 18px; width: 8px; height: 8px; border: 2px solid var(--signal); background: var(--fond); border-radius: 50% }
+.parcours .dates { font: 13px var(--donnee); color: var(--gris); padding-top: 2px }
+.parcours .lieu { display: block; color: var(--gris); font-size: 14px }
+.parcours .lat { display: block; font: 11px var(--donnee); color: var(--gris); letter-spacing: .04em }
+.competences { display: grid; gap: 16px; margin-top: 24px }
+.competences div { display: grid; gap: 6px }
+.distinctions { margin: 24px 0 0; padding: 0; list-style: none; display: grid; gap: 10px }
+.distinctions li { padding-left: 20px; position: relative }
+.distinctions li::before { content: "↗"; position: absolute; left: 0; color: var(--signal); font-family: var(--donnee) }
+.pied { font: 12px var(--donnee); color: var(--gris); border-top: 1px solid var(--trait); padding-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 24px }
+
+dialog { border: 0; padding: 0; background: transparent; max-width: min(1400px, 94vw) }
+dialog::backdrop { background: rgb(5 10 15 / .9) }
+dialog img { max-height: 84vh; max-width: 100%; width: auto; border-radius: 2px; display: block }
+dialog p { color: #E4EAEE; font: 13px var(--donnee); margin: 8px 0 0 }
+dialog form button { position: absolute; top: 8px; right: 8px; font: 12px var(--donnee); background: #0E1A24; color: #E4EAEE; border: 1px solid #56707F; border-radius: 2px; padding: 4px 10px; cursor: pointer }
+
+@media (max-width: 860px) {
+  .entete { grid-template-columns: 1fr; gap: 24px }
+  .trace { max-width: 360px }
+}
+@media (max-width: 760px) {
+  .barre nav, .barre .compte { display: none }
+  .barre .theme { margin-left: auto }
+  .identite { grid-template-columns: 1fr; gap: 16px }
+  .photo { width: 96px }
+  .projet { grid-template-columns: 1fr; gap: 20px }
+  .meta { position: static }
+  .meta dl { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)) }
+  .seuils .mesures { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .colonnes { grid-template-columns: 1fr }
+  .parcours li { grid-template-columns: 1fr; gap: 2px }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  .trace .meridien { animation: none; stroke-dashoffset: 0 }
+  .balayage img { clip-path: none; transition: none }
+}
+</style>
+<div class="page" id="haut">
+<div class="barre"><a class="marque" href="#haut" aria-label="Elfried Kinzoun, haut de page"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+<defs><clipPath id="ek-hauteur"><rect x="0" y="14" width="48" height="20"/></clipPath></defs>
+<path class="reticule" d="M4 12.5V4h8.5M35.5 4H44v8.5M44 35.5V44h-8.5M12.5 44H4v-8.5" fill="none" stroke-width="2.6"/>
+<g transform="translate(-1.2 0)"><g class="lettre">
+<rect x="11.5" y="14" width="3.4" height="20"/><rect x="11.5" y="14" width="10" height="3.4"/>
+<rect x="11.5" y="22.3" width="8.2" height="3.4"/><rect x="11.5" y="30.6" width="10" height="3.4"/></g>
+<path class="bras" clip-path="url(#ek-hauteur)" d="M28 27.4 39.6 12.6M31.6 22.6 40.4 35.6" stroke-width="3.4"/>
+<path class="reticule" d="M28 16.6v14.8" stroke-width="3.4"/>
+<circle class="point" cx="28" cy="14" r="2.6" stroke-width="2.2"/><circle class="point" cx="28" cy="34" r="2.6" stroke-width="2.2"/></g></svg><span>Elfried Kinzoun</span></a><span class="compte">6 passages · mis à jour le 2026-12-18</span>
+  <nav aria-label="Sections"><a href="#t-projets">Projets</a><a href="#t-parcours">Parcours</a><a href="#t-competences">Compétences</a></nav>
+  <button class="theme" type="button">Clair</button><span class="progres" aria-hidden="true"></span></div>
+<header class="entete">
+  <div class="identite">
+    <img class="photo" src="assets/photo.webp" alt="Portrait de Elfried Kinzoun">
+    <div>
+      <h1>Elfried Kinzoun</h1>
+      <p class="titre">Ingénieur IA en formation · vision par ordinateur, imagerie satellite, robotique</p>
+      <p class="accroche">Je construis des modèles de vision qui tiennent dans peu de mémoire et qui disent quand ils ne savent pas : détection d&#x27;inondations et d&#x27;incendies sur images Sentinel-2, surveillance vidéo, drones et robots.</p>
+      <p class="recherche"><span class="etiquette">Je cherche</span><br>Stage de 6 mois à partir d&#x27;avril 2027, puis alternance en ING4 (septembre 2027) · vision par ordinateur, imagerie satellite, robotique, IA générative.</p>
+      <ul class="contacts"><li><span class="etiquette">E-mail</span><span>ekfriedkinzoun@gmail.com</span><button class="copier" type="button" data-texte="ekfriedkinzoun@gmail.com">Copier</button></li><li><span class="etiquette">GitHub</span><a href="https://github.com/elfried96">github.com/elfried96</a></li><li><span class="etiquette">LinkedIn</span><a href="https://www.linkedin.com/in/elfried-kinzoun-858063278">linkedin.com/in/elfried-kinzoun-858063278</a></li></ul>
+    </div>
+  </div>
+  <div class="trace">
+<span class="etiquette">Trace au sol · méridien 2° E</span>
+<svg viewBox="0 0 220 230" role="img" aria-labelledby="trace-titre"><title id="trace-titre">Cotonou et Paris sont presque sur le même méridien, à 4 700 km l'un de l'autre</title>
+<g class="grille">
+<line x1="0" y1="20" x2="220" y2="20"/><line x1="0" y1="75" x2="220" y2="75"/><line x1="0" y1="130" x2="220" y2="130"/>
+<line x1="0" y1="185" x2="220" y2="185"/></g>
+<text x="0" y="14">50° N</text><text x="0" y="69">35° N</text><text x="0" y="124">20° N</text><text x="0" y="179">5° N</text>
+<line class="meridien" x1="56" y1="208" x2="56" y2="23"/>
+<circle class="point" cx="56" cy="23" r="5"/><circle class="point" cx="56" cy="207" r="5"/>
+<text class="lieu" x="70" y="34">Paris · Bezons</text><text x="70" y="48">48,9° N · 2,3° E</text>
+<text class="lieu" x="70" y="204">Cotonou</text><text x="70" y="218">6,4° N · 2,4° E</text>
+<text x="70" y="114">4 700 km</text><text x="70" y="128">plein nord</text></svg>
+<span>Formé au Bénin, en MSc à Paris.</span></div>
+</header>
+<section aria-labelledby="t-projets">
+  <div class="section-tete"><h2 id="t-projets">Projets</h2><div class="filtres" role="group" aria-label="Filtrer par domaine"><button type="button" data-domaine="tous" aria-pressed="true">Tous</button><button type="button" data-domaine="Vision" aria-pressed="false">Vision</button><button type="button" data-domaine="Imagerie satellite" aria-pressed="false">Imagerie satellite</button><button type="button" data-domaine="IA embarquée" aria-pressed="false">IA embarquée</button><button type="button" data-domaine="Web" aria-pressed="false">Web</button><button type="button" data-domaine="Génie logiciel" aria-pressed="false">Génie logiciel</button><button type="button" data-domaine="Robotique" aria-pressed="false">Robotique</button><button type="button" data-domaine="IA générative" aria-pressed="false">IA générative</button><button type="button" data-domaine="Agriculture" aria-pressed="false">Agriculture</button></div></div>
+  <div class="projets"><article class="projet" id="one-look" data-domaines="Vision|Imagerie satellite|IA embarquée"><div class="meta"><span class="passage">PASSAGE 01</span><span class="statut fini">terminé</span><dl><div><dt>Année</dt><dd>2026</dd></div><div><dt>Cadre</dt><dd>Piscine de sélection de l&#x27;Intelligence Lab (ECE Paris) · projet individuel, mentor Lilian Rage · retenu parmi les 25 Makers</dd></div><div><dt>Domaines</dt><dd>Vision · Imagerie satellite · IA embarquée</dd></div></dl></div><div class="corps"><h3>One Look</h3><p class="sous-titre">Inondations et incendies vus de l&#x27;espace, en une passe</p><figure class="couverture balayage"><button type="button" data-src="assets/one-look/demo-centre-de-veille.webp" data-legende="Le Centre de veille : la carte, la décision et les zones qui ont pesé"><img src="assets/one-look/demo-centre-de-veille.webp" alt="Le Centre de veille : la carte, la décision et les zones qui ont pesé" loading="lazy"></button><figcaption>Le Centre de veille : la carte, la décision et les zones qui ont pesé</figcaption></figure><p>Un réseau de 6,1 Mo lit une tuile Sentinel-2 de 5 × 5 km et répond Normal, Alerte inondation, Alerte incendie ou Inconnu. Pensé pour tourner à bord d&#x27;un satellite.</p><div class="chiffres"><div><strong>6,1 Mo</strong><span>taille du modèle</span></div><div><strong>15 ms</strong><span>par tuile, un cœur</span></div><div><strong>95 %</strong><span>des incendies détectés</span></div><div><strong>1,4 %</strong><span>de fausses alertes</span></div></div><div class="seuils" data-positions="[{&quot;seuil&quot;: &quot;aucun&quot;, &quot;rappel_inondation&quot;: &quot;76 %&quot;, &quot;rappel_incendie&quot;: &quot;95 %&quot;, &quot;fausses_alertes&quot;: &quot;2,3 %&quot;, &quot;inconnu&quot;: &quot;0&quot;, &quot;note&quot;: &quot;Le modèle répond toujours, même quand il hésite.&quot;}, {&quot;seuil&quot;: &quot;0,67&quot;, &quot;rappel_inondation&quot;: &quot;72 %&quot;, &quot;rappel_incendie&quot;: &quot;95 %&quot;, &quot;fausses_alertes&quot;: &quot;1,4 %&quot;, &quot;inconnu&quot;: &quot;9&quot;, &quot;note&quot;: &quot;Le seuil retenu : le meilleur compromis sur la validation.&quot;, &quot;retenu&quot;: true}, {&quot;seuil&quot;: &quot;0,83&quot;, &quot;rappel_inondation&quot;: &quot;60 %&quot;, &quot;rappel_incendie&quot;: &quot;94 %&quot;, &quot;fausses_alertes&quot;: &quot;0,5 %&quot;, &quot;inconnu&quot;: &quot;25&quot;, &quot;note&quot;: &quot;Très prudent : 2 fausses alertes, mais 3 inondations de plus manquées.&quot;}]"><span class="etiquette">Le seuil « inconnu », réglé sur la validation</span><div class="ligne"><input type="range" min="0" max="2" step="1" value="1" aria-label="Seuil de confiance « inconnu »"><output></output></div><div class="mesures" aria-live="polite"><div><strong class="eau" data-k="rappel_inondation"></strong><span>inondations détectées</span></div><div><strong class="feu" data-k="rappel_incendie"></strong><span>incendies détectés</span></div><div><strong class="" data-k="fausses_alertes"></strong><span>fausses alertes</span></div><div><strong class="" data-k="inconnu"></strong><span>tuiles en « inconnu »</span></div></div><p class="commentaire"></p><p class="source">Mesures sur les 546 tuiles du test (25 inondations, 88 incendies, 433 normales), docs/results.md de One Look</p></div><ul class="realisations"><li>Jeu de 3 312 tuiles harmonisées en Sentinel-2 L2A, avec des normales pièges (océans, rizières, neige, laves anciennes)</li><li>Découpage par région pour éviter les fuites entre entraînement et test</li><li>MobileNetV3-Small adapté à 6 bandes, entraîné sur GPU distant, exporté en ONNX</li><li>Réponse « inconnu » calibrée sur la validation pour les phénomènes jamais vus</li><li>Démo « Centre de veille » : carte, décision, zones qui ont pesé, tuiles voisines</li></ul><div class="galerie"><figure><button type="button" data-src="assets/one-look/01-inondation-bolivie.webp" data-legende="Inondation en Bolivie : alerte levée sur une tuile jamais vue"><img src="assets/one-look/01-inondation-bolivie.webp" alt="Inondation en Bolivie : alerte levée sur une tuile jamais vue" loading="lazy"></button><figcaption>Inondation en Bolivie : alerte levée sur une tuile jamais vue</figcaption></figure><figure><button type="button" data-src="assets/one-look/02-incendie-californie.webp" data-legende="Zone brûlée récente en Californie"><img src="assets/one-look/02-incendie-californie.webp" alt="Zone brûlée récente en Californie" loading="lazy"></button><figcaption>Zone brûlée récente en Californie</figcaption></figure><figure><button type="button" data-src="assets/one-look/03-piege-eau-gange.webp" data-legende="Piège : le Gange en saison normale reste Normal"><img src="assets/one-look/03-piege-eau-gange.webp" alt="Piège : le Gange en saison normale reste Normal" loading="lazy"></button><figcaption>Piège : le Gange en saison normale reste Normal</figcaption></figure><figure><button type="button" data-src="assets/one-look/05-echec-lave-la-palma.webp" data-legende="Lave de La Palma, phénomène jamais vu : le modèle répond Normal au lieu d&#x27;Inconnu, l&#x27;échec à régler"><img src="assets/one-look/05-echec-lave-la-palma.webp" alt="Lave de La Palma, phénomène jamais vu : le modèle répond Normal au lieu d&#x27;Inconnu, l&#x27;échec à régler" loading="lazy"></button><figcaption>Lave de La Palma, phénomène jamais vu : le modèle répond Normal au lieu d&#x27;Inconnu, l&#x27;échec à régler</figcaption></figure><figure><button type="button" data-src="assets/one-look/carte-monde.webp" data-legende="Les sites du jeu de données dans le monde"><img src="assets/one-look/carte-monde.webp" alt="Les sites du jeu de données dans le monde" loading="lazy"></button><figcaption>Les sites du jeu de données dans le monde</figcaption></figure></div><ul class="stack" aria-label="Outils"><li>PyTorch</li><li>ONNX</li><li>Sentinel-2</li><li>rasterio</li><li>FastAPI</li><li>MkDocs</li></ul><div class="liens"><a href="https://github.com/elfried96/onelook-alert_Elf">Code ↗</a><a href="https://onelook-alert-elf.readthedocs.io/fr/latest/">Documentation ↗</a></div></div></article><article class="projet" id="deauville-festival-du-rire" data-domaines="Web|Génie logiciel"><div class="meta"><span class="passage">PASSAGE 02</span><span class="statut fini">terminé</span><dl><div><dt>Année</dt><dd>2026</dd></div><div><dt>Cadre</dt><dd>Cours de programmation orientée objet · ECE Paris</dd></div><div><dt>Domaines</dt><dd>Web · Génie logiciel</dd></div></dl></div><div class="corps"><h3>Festival du Rire de Deauville</h3><p class="sous-titre">Le programme d&#x27;un festival, de la classe Python au site public</p><figure class="couverture balayage"><button type="button" data-src="assets/deauville-festival-du-rire/home.webp" data-legende="Accueil du site public"><img src="assets/deauville-festival-du-rire/home.webp" alt="Accueil du site public" loading="lazy"></button><figcaption>Accueil du site public</figcaption></figure><p>Lieux, artistes et spectacles modélisés en classes Python, avec une ligne de commande, une API JSON, un site public et une admin. Toutes les règles du festival sont vérifiées au même endroit et chaque refus est une phrase claire.</p><ul class="realisations"><li>Modèle objet du festival et règles métier centralisées</li><li>API FastAPI et site public filtrable par jour, lieu et type</li><li>Admin pour les organisateurs, refus expliqués en français</li><li>Pages pensées pour le téléphone</li></ul><div class="galerie"><figure><button type="button" data-src="assets/deauville-festival-du-rire/programme.webp" data-legende="Le programme, filtrable par jour, lieu et type"><img src="assets/deauville-festival-du-rire/programme.webp" alt="Le programme, filtrable par jour, lieu et type" loading="lazy"></button><figcaption>Le programme, filtrable par jour, lieu et type</figcaption></figure><figure><button type="button" data-src="assets/deauville-festival-du-rire/admin-refused.webp" data-legende="L&#x27;admin refuse un créneau impossible avec une phrase claire"><img src="assets/deauville-festival-du-rire/admin-refused.webp" alt="L&#x27;admin refuse un créneau impossible avec une phrase claire" loading="lazy"></button><figcaption>L&#x27;admin refuse un créneau impossible avec une phrase claire</figcaption></figure><figure><button type="button" data-src="assets/deauville-festival-du-rire/phone-home.webp" data-legende="Le site sur téléphone"><img src="assets/deauville-festival-du-rire/phone-home.webp" alt="Le site sur téléphone" loading="lazy"></button><figcaption>Le site sur téléphone</figcaption></figure></div><ul class="stack" aria-label="Outils"><li>Python</li><li>FastAPI</li><li>HTML/CSS</li><li>pytest</li><li>uv</li></ul><div class="liens"><a href="https://github.com/elfried96/deauville-festiElf">Code ↗</a></div></div></article><article class="projet" id="fpv-drone-lab" data-domaines="Robotique|Vision"><div class="meta"><span class="passage">PASSAGE 03</span><span class="statut pause">en pause</span><dl><div><dt>Année</dt><dd>2026</dd></div><div><dt>Cadre</dt><dd>Projet personnel</dd></div><div><dt>Domaines</dt><dd>Robotique · Vision</dd></div></dl></div><div class="corps"><h3>Martinet, drone FPV en simulation</h3><p class="sous-titre">Patrouille autonome sous ROS 2 et Gazebo</p><figure class="couverture balayage"><button type="button" data-src="assets/fpv-drone-lab/trois-quarts-avant.webp" data-legende="Martinet dans le studio Gazebo"><img src="assets/fpv-drone-lab/trois-quarts-avant.webp" alt="Martinet dans le studio Gazebo" loading="lazy"></button><figcaption>Martinet dans le studio Gazebo</figcaption></figure><p>Un quadricoptère de 500 mm modélisé dans Gazebo, avec caméra FPV, caméra 3D et lidar 360°, piloté en vitesse sous ROS 2. Il patrouille un site et repère les intrus.</p><div class="chiffres"><div><strong>16</strong><span>nappes du lidar 3D</span></div><div><strong>200 Hz</strong><span>centrale inertielle</span></div></div><ul class="realisations"><li>Modèle du drone : châssis carbone, patins, capteurs et leurs topics ROS 2</li><li>Expériences scriptées : évitement, suivi, course, patrouille</li><li>Tableau de bord des capteurs en vol</li></ul><div class="galerie"><figure><button type="button" data-src="assets/fpv-drone-lab/tableau-de-bord.webp" data-legende="Tableau de bord des capteurs en vol"><img src="assets/fpv-drone-lab/tableau-de-bord.webp" alt="Tableau de bord des capteurs en vol" loading="lazy"></button><figcaption>Tableau de bord des capteurs en vol</figcaption></figure><figure><button type="button" data-src="assets/fpv-drone-lab/capteurs.webp" data-legende="Caméra FPV, caméra 3D et lidar"><img src="assets/fpv-drone-lab/capteurs.webp" alt="Caméra FPV, caméra 3D et lidar" loading="lazy"></button><figcaption>Caméra FPV, caméra 3D et lidar</figcaption></figure><figure><button type="button" data-src="assets/fpv-drone-lab/dessus.webp" data-legende="Vue de dessus : châssis X de 500 mm"><img src="assets/fpv-drone-lab/dessus.webp" alt="Vue de dessus : châssis X de 500 mm" loading="lazy"></button><figcaption>Vue de dessus : châssis X de 500 mm</figcaption></figure></div><ul class="stack" aria-label="Outils"><li>ROS 2 Jazzy</li><li>Gazebo Harmonic</li><li>Python</li></ul><p class="note">Code privé, visible sur demande.</p></div></article><article class="projet" id="encre-electorale" data-domaines="Vision|Web"><div class="meta"><span class="passage">PASSAGE 04</span><span class="statut fini">terminé</span><dl><div><dt>Année</dt><dd>2026</dd></div><div><dt>Cadre</dt><dd>Projet personnel</dd></div><div><dt>Domaines</dt><dd>Vision · Web</dd></div></dl></div><div class="corps"><h3>Détecteur d&#x27;encre électorale</h3><p class="sous-titre">Vérifier d&#x27;une photo qu&#x27;un électeur a déjà voté</p><p>Une photo de la main suffit : MediaPipe repère le doigt et l&#x27;API dit si l&#x27;encre indélébile est présente. Backend FastAPI, interface Next.js, le tout déployé en ligne.</p><ul class="realisations"><li>API FastAPI avec MediaPipe Tasks</li><li>Interface Next.js et Tailwind</li><li>Déploiement Render et Vercel</li></ul><ul class="stack" aria-label="Outils"><li>MediaPipe</li><li>FastAPI</li><li>Next.js</li><li>Docker</li></ul><div class="liens"><a href="https://ink-detection.vercel.app">Essayer ↗</a><a href="https://github.com/elfried96/electoral-ink-detector">Code ↗</a></div></div></article><article class="projet" id="surveillance-orchestrator" data-domaines="Vision|IA générative"><div class="meta"><span class="passage">PASSAGE 05</span><span class="statut fini">terminé</span><dl><div><dt>Année</dt><dd>2025</dd></div><div><dt>Cadre</dt><dd>Mémoire de licence · IFRI</dd></div><div><dt>Domaines</dt><dd>Vision · IA générative</dd></div></dl></div><div class="corps"><h3>Surveillance Orchestrator</h3><p class="sous-titre">Un modèle vision-langage qui pilote les détecteurs</p><p>Pour la vidéosurveillance en grande surface : un modèle vision-langage décide quels outils lancer (YOLOv8, DeepSORT, validateurs) afin de réduire les fausses alertes de vol.</p><ul class="realisations"><li>Orchestration dynamique d&#x27;outils de détection et de suivi</li><li>Traitement quasi temps réel de plusieurs flux vidéo</li><li>Objectif : moins de 3 % de faux positifs</li></ul><ul class="stack" aria-label="Outils"><li>VLM</li><li>YOLOv8</li><li>DeepSORT</li><li>Python</li></ul><div class="liens"><a href="https://github.com/elfried96/ProjetMemoire">Code ↗</a></div></div></article><article class="projet" id="cassava-oluso" data-domaines="Vision|Agriculture"><div class="meta"><span class="passage">PASSAGE 06</span><span class="statut fini">terminé</span><dl><div><dt>Année</dt><dd>2025</dd></div><div><dt>Cadre</dt><dd>Pioneers Academy Program</dd></div><div><dt>Domaines</dt><dd>Vision · Agriculture</dd></div></dl></div><div class="corps"><h3>Cassava Olùṣọ́</h3><p class="sous-titre">Les maladies du manioc reconnues sur une photo de feuille</p><p>Une application web qui classe une photo de feuille de manioc parmi les cinq principales maladies ou l&#x27;état sain, pour aider les cultivateurs à agir vite.</p><ul class="realisations"><li>Classifieur d&#x27;images entraîné sur des feuilles de manioc</li><li>Application web de dépôt de photo et de diagnostic</li></ul><ul class="stack" aria-label="Outils"><li>TensorFlow</li><li>Python</li><li>Web</li></ul><div class="liens"><a href="https://elfried96.github.io/elfriedkinzounpionnier/">Voir le site ↗</a><a href="https://github.com/elfried96/elfriedkinzounpionnier">Code ↗</a></div></div></article></div>
+</section>
+<div class="colonnes">
+  <section aria-labelledby="t-parcours">
+    <div class="section-tete"><h2 id="t-parcours">Parcours</h2></div>
+    <ol class="parcours"><li><span class="dates">oct. 2026 → 2028<span class="lat">48,9° N · France</span></span><span>MSc Intelligence artificielle (MSc 1)<span class="lieu">ECE Paris</span></span></li><li><span class="dates">depuis déc. 2026<span class="lat">48,9° N · France</span></span><span>Maker : un des 25 retenus à l&#x27;issue de la piscine<span class="lieu">Intelligence Lab, ECE Paris</span></span></li><li><span class="dates">oct. → nov. 2026<span class="lat">48,9° N · France</span></span><span>Piscine de sélection, projet individuel One Look<span class="lieu">Intelligence Lab, ECE Paris</span></span></li><li><span class="dates">déc. 2025 → juin 2026<span class="lat">6,4° N · Bénin</span></span><span>Développeur IA : modèles mis en production, API FastAPI, vision<span class="lieu">Digit Consult (Bénin)</span></span></li><li><span class="dates">mars → déc. 2025<span class="lat">6,4° N · Bénin</span></span><span>Stage en machine learning : modèles et pipelines de données<span class="lieu">Digit Consult (Bénin)</span></span></li><li><span class="dates">août → oct. 2024<span class="lat">6,4° N · Bénin</span></span><span>Stage : détection d&#x27;objets sur images de terrain<span class="lieu">Ministère de la Défense nationale (Bénin)</span></span></li><li><span class="dates">2022 → 2025<span class="lat">6,4° N · Bénin</span></span><span>Licence en intelligence artificielle, mention Bien<span class="lieu">IFRI, Université d&#x27;Abomey-Calavi (Bénin)</span></span></li><li><span class="dates">depuis 2023<span class="lat">6,4° N · Bénin</span></span><span>Membre fondateur, équipe IT, coach technique du Tekbot Robotics Challenge 2025<span class="lieu">Tekbot Robotics (Bénin)</span></span></li></ol>
+  </section>
+  <section aria-labelledby="t-competences">
+    <div class="section-tete"><h2 id="t-competences">Compétences</h2></div>
+    <div class="competences"><div><span class="etiquette">Langages</span><ul class="stack"><li>Python</li><li>SQL</li><li>C/C++</li><li>Java</li></ul></div><div><span class="etiquette">Apprentissage</span><ul class="stack"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>Transformers</li><li>ONNX</li></ul></div><div><span class="etiquette">Vision</span><ul class="stack"><li>OpenCV</li><li>YOLO</li><li>MediaPipe</li><li>segmentation</li><li>Sentinel-2</li><li>rasterio</li></ul></div><div><span class="etiquette">Mise en service</span><ul class="stack"><li>FastAPI</li><li>Django</li><li>Gradio</li><li>Docker</li><li>Hugging Face</li></ul></div><div><span class="etiquette">Robotique</span><ul class="stack"><li>ROS 2</li><li>Gazebo</li><li>PX4</li></ul></div><div><span class="etiquette">Outils</span><ul class="stack"><li>Git</li><li>Linux</li><li>uv</li><li>Colab</li><li>Kaggle</li></ul></div><div><span class="etiquette">Langues</span><span>Français courant · Anglais B1 (TOEIC 2026) · Fon, langue maternelle</span></div></div>
+    <ul class="distinctions"><li>Vainqueur du SCOP Robotics Challenge 2022-2023 (robot de tri des déchets par couleur)</li><li>Top 10 du hackathon multimodal avec Agritube (plateforme pour agriculteurs, en langue fon)</li><li>Software engineer de BenRover, premier rover construit au Bénin (Cars4Mars African Rover Challenge)</li></ul>
+  </section>
+</div>
+<footer class="pied"><span>Bezons (Val-d&#x27;Oise) · Île-de-France</span><span>mis à jour le 2026-12-18</span></footer>
+</div>
+<dialog id="vue"><form method="dialog"><button type="submit">Fermer</button></form><img src="" alt=""><p></p></dialog>
+<script>
+const animer = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Bascule clair / sombre, retenue dans ce navigateur seulement.
+const racine = document.documentElement, bascule = document.querySelector('.theme');
+const theme = () => racine.dataset.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+function appliquer(t) { if (t) racine.dataset.theme = t; bascule.textContent = theme() === 'dark' ? 'Clair' : 'Sombre'; }
+try { appliquer(localStorage.getItem('theme')); } catch { appliquer(); }
+bascule.addEventListener('click', () => {
+  const t = theme() === 'dark' ? 'light' : 'dark';
+  appliquer(t); try { localStorage.setItem('theme', t); } catch {}
+});
+
+// Progression de lecture dans la barre.
+const progres = document.querySelector('.progres');
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  progres.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+}, { passive: true });
+
+// Filtres par domaine.
+const boutons = document.querySelectorAll('.filtres button');
+boutons.forEach(b => b.addEventListener('click', () => {
+  boutons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  const d = b.dataset.domaine;
+  document.querySelectorAll('.projet').forEach(p => {
+    p.hidden = d !== 'tous' && !p.dataset.domaines.split('|').includes(d);
+  });
+}));
+
+// Chiffres comptés à l'apparition, couvertures balayées comme une ligne de capteur.
+function compter(el) {
+  const brut = el.textContent, m = brut.match(/^([0-9]+)(?:,([0-9]+))?(.*)$/);
+  if (!m || !animer) return;
+  const dec = m[2] ? m[2].length : 0, cible = parseFloat(m[1] + '.' + (m[2] || '0')), t0 = performance.now();
+  const pas = t => {
+    const k = Math.min(1, (t - t0) / 900), v = cible * (1 - Math.pow(1 - k, 3));
+    el.textContent = v.toFixed(dec).replace('.', ',') + m[3];
+    if (k < 1) requestAnimationFrame(pas); else el.textContent = brut;
+  };
+  requestAnimationFrame(pas);
+}
+const vus = new IntersectionObserver(entrees => entrees.forEach(e => {
+  if (!e.isIntersecting) return;
+  vus.unobserve(e.target);
+  if (e.target.classList.contains('balayage')) e.target.classList.add('vu');
+  else e.target.querySelectorAll('strong').forEach(compter);
+}), { threshold: .2 });
+document.querySelectorAll('.chiffres, .balayage').forEach(el => vus.observe(el));
+
+// Seuil « inconnu » : trois positions mesurées.
+document.querySelectorAll('.seuils').forEach(s => {
+  const pos = JSON.parse(s.dataset.positions), curseur = s.querySelector('input'), sortie = s.querySelector('output');
+  const maj = () => {
+    const p = pos[curseur.value];
+    sortie.textContent = p.seuil === 'aucun' ? 'sans seuil' : 'seuil ' + p.seuil;
+    curseur.setAttribute('aria-valuetext', sortie.textContent);
+    for (const k of ['rappel_inondation', 'rappel_incendie', 'fausses_alertes', 'inconnu'])
+      s.querySelector('[data-k="' + k + '"]').textContent = p[k];
+    s.querySelector('.commentaire').textContent = p.note;
+  };
+  curseur.addEventListener('input', maj); maj();
+});
+
+// Agrandissement des images.
+const vue = document.getElementById('vue');
+document.querySelectorAll('[data-src]').forEach(b => b.addEventListener('click', () => {
+  vue.querySelector('img').src = b.dataset.src;
+  vue.querySelector('img').alt = b.dataset.legende;
+  vue.querySelector('p').textContent = b.dataset.legende;
+  vue.showModal();
+}));
+vue.addEventListener('click', e => { if (e.target === vue) vue.close(); });
+
+document.querySelectorAll('.copier').forEach(b => b.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(b.dataset.texte); b.textContent = 'Copié'; }
+  catch { const r = document.createRange(); r.selectNodeContents(b.previousElementSibling);
+    getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Sélectionné'; }
+}));
+</script>
 </html>

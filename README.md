@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @elfried96
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Portfolio d'Elfried Kinzoun
 
-<!---
-elfried96/elfried96 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Vision par ordinateur, imagerie satellite, robotique. Page générée depuis un dépôt privé ; l'ancien site de 2023 est dans la branche `archive-2023`.
+
+En ligne : https://elfried96.github.io/
